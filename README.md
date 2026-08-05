@@ -1,19 +1,19 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Xeleste&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20×%20Graphic%20Designer%20%7C%20Cambodia%20🇰🇭&descAlignY=58&descSize=18&descColor=a78bfa" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3d2b00,100:6b4a00&height=200&section=header&text=Xeleste&fontSize=72&fontColor=FFD700&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20×%20Graphic%20Designer%20%7C%20Cambodia%20🇰🇭&descAlignY=58&descSize=18&descColor=D4AF37" />
 
 <!-- TYPING SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+real-world+systems+%F0%9F%8F%97%EF%B8%8F;Turning+client+payloads+into+production+schemas+%F0%9F%94%A7;Design+first%2C+then+code+it+right+%E2%9C%A8;Running+Rimora+Studio+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=FFD700&center=true&vCenter=true&width=650&lines=Building+real-world+systems+%F0%9F%8F%97%EF%B8%8F;Turning+client+payloads+into+production+schemas+%F0%9F%94%A7;Design+first%2C+then+code+it+right+%E2%9C%A8;Running+Rimora+Studio+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
 <!-- SOCIAL BADGES -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-mengseang.netlify.app-7c3aed?style=flat-square&logo=google-chrome&logoColor=white)](https://mengseang.netlify.app)
-[![Email](https://img.shields.io/badge/Email-xeleste.dev@gmail.com-7c3aed?style=flat-square&logo=gmail&logoColor=white)](mailto:xeleste.dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-neang--mengseang-7c3aed?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neang-mengseang/)
-[![Facebook](https://img.shields.io/badge/Facebook-neang.mengseang-7c3aed?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/neang.mengseang/)
-[![Profile Views](https://komarev.com/ghpvc/?username=neang-mengseang&style=flat-square&color=7c3aed&label=Profile+Views)](https://github.com/neang-mengseang)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mengseang.netlify.app-D4AF37?style=flat-square&logo=google-chrome&logoColor=FFD700&labelColor=1a1400)](https://mengseang.netlify.app)
+[![Email](https://img.shields.io/badge/Email-xeleste.dev@gmail.com-D4AF37?style=flat-square&logo=gmail&logoColor=FFD700&labelColor=1a1400)](mailto:xeleste.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-neang--mengseang-D4AF37?style=flat-square&logo=linkedin&logoColor=FFD700&labelColor=1a1400)](https://www.linkedin.com/in/neang-mengseang/)
+[![Facebook](https://img.shields.io/badge/Facebook-neang.mengseang-D4AF37?style=flat-square&logo=facebook&logoColor=FFD700&labelColor=1a1400)](https://www.facebook.com/neang.mengseang/)
+[![Profile Views](https://komarev.com/ghpvc/?username=neang-mengseang&style=flat-square&color=D4AF37&label=Profile+Views)](https://github.com/neang-mengseang)
 
 </div>
 
@@ -92,12 +92,12 @@ const xeleste = {
 
 | 🌌 Solar System Simulator | 📰 Khmer Chronicles |
 |:---:|:---:|
-| [![Solar System](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=Solar_System_Simulator&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9)](https://github.com/neang-mengseang/Solar_System_Simulator) | [![Khmer Chronicles](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=KhmerChronicles&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9)](https://github.com/neang-mengseang/KhmerChronicles) |
+| [![Solar System](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=Solar_System_Simulator&hide_border=true&bg_color=0d0d0d&title_color=FFD700&icon_color=D4AF37&text_color=f5e6c8&border_color=B8860B)](https://github.com/neang-mengseang/Solar_System_Simulator) | [![Khmer Chronicles](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=KhmerChronicles&hide_border=true&bg_color=0d0d0d&title_color=FFD700&icon_color=D4AF37&text_color=f5e6c8&border_color=B8860B)](https://github.com/neang-mengseang/KhmerChronicles) |
 | 3D solar system built with Three.js, NASA-inspired visuals | Cultural news & travel platform celebrating Khmer identity |
 
 | 🔀 LLM Router | 📦 velora-sdk |
 |:---:|:---:|
-| [![LLM Router](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=LLM-Router&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9)](https://github.com/neang-mengseang/LLM-Router) | [![velora-sdk](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=velora-sdk&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9)](https://github.com/neang-mengseang/velora-sdk) |
+| [![LLM Router](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=LLM-Router&hide_border=true&bg_color=0d0d0d&title_color=FFD700&icon_color=D4AF37&text_color=f5e6c8&border_color=B8860B)](https://github.com/neang-mengseang/LLM-Router) | [![velora-sdk](https://github-readme-stats.vercel.app/api/pin/?username=neang-mengseang&repo=velora-sdk&hide_border=true&bg_color=0d0d0d&title_color=FFD700&icon_color=D4AF37&text_color=f5e6c8&border_color=B8860B)](https://github.com/neang-mengseang/velora-sdk) |
 | Self-hosted, OpenAI-compatible API gateway across 14 providers with auto-failover | TypeScript SDK for Velora, the cron automation platform below |
 
 </div>
@@ -110,17 +110,17 @@ const xeleste = {
 
 | 🚀 Rimora Studio | ⏱️ Velora |
 |:---:|:---:|
-| [![Rimora Studio](https://img.shields.io/badge/Visit-rimorastudio.netlify.app-a78bfa?style=for-the-badge&logo=vercel&logoColor=white)](https://rimorastudio.netlify.app/) | [![Velora](https://img.shields.io/badge/Visit-velora.psalinks.com-a78bfa?style=for-the-badge&logo=clockify&logoColor=white)](https://velora.psalinks.com/) |
+| [![Rimora Studio](https://img.shields.io/badge/Visit-rimorastudio.netlify.app-D4AF37?style=for-the-badge&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimorastudio.netlify.app/) | [![Velora](https://img.shields.io/badge/Visit-velora.psalinks.com-D4AF37?style=for-the-badge&logo=clockify&logoColor=FFD700&labelColor=1a1400)](https://velora.psalinks.com/) |
 | The studio's own site — Next.js, scroll-reactive animations, cursor parallax, and a bento-grid case-study layout | API-first cron automation platform — schedule, trigger, and monitor recurring jobs without owning scheduler infra |
 
 | 🔗 PsaLinks | 🔌 RimAPI |
 |:---:|:---:|
-| [![PsaLinks](https://img.shields.io/badge/Visit-psalinks.com-a78bfa?style=for-the-badge&logo=link&logoColor=white)](https://psalinks.com) | [![RimAPI](https://img.shields.io/badge/Visit-rimapi.psalinks.com-a78bfa?style=for-the-badge&logo=fastapi&logoColor=white)](https://rimapi.psalinks.com) |
+| [![PsaLinks](https://img.shields.io/badge/Visit-psalinks.com-D4AF37?style=for-the-badge&logo=link&logoColor=FFD700&labelColor=1a1400)](https://psalinks.com) | [![RimAPI](https://img.shields.io/badge/Visit-rimapi.psalinks.com-D4AF37?style=for-the-badge&logo=fastapi&logoColor=FFD700&labelColor=1a1400)](https://rimapi.psalinks.com) |
 | SaaS platform for branded short links, real-time click analytics, campaign grouping, and multi-tenant workspaces with usage-based billing | API gateway with JWT auth, rate limiting, versioned endpoints, and an interactive developer portal |
 
 | 📱 Magic QR | 🛍️ AngkorMobile |
 |:---:|:---:|
-| [![Magic QR](https://img.shields.io/badge/Visit-magic--qr.netlify.app-a78bfa?style=for-the-badge&logo=qr-code&logoColor=white)](https://magic-qr.netlify.app) | [![AngkorMobile](https://img.shields.io/badge/Visit-angkormobile.psalinks.com-a78bfa?style=for-the-badge&logo=shopify&logoColor=white)](https://angkormobile.psalinks.com) |
+| [![Magic QR](https://img.shields.io/badge/Visit-magic--qr.netlify.app-D4AF37?style=for-the-badge&logo=qr-code&logoColor=FFD700&labelColor=1a1400)](https://magic-qr.netlify.app) | [![AngkorMobile](https://img.shields.io/badge/Visit-angkormobile.psalinks.com-D4AF37?style=for-the-badge&logo=shopify&logoColor=FFD700&labelColor=1a1400)](https://angkormobile.psalinks.com) |
 | Unlimited, no-tracking QR generator — 36 code types, no account, runs entirely in the browser | Bilingual (EN/KH) e-commerce storefront for a mobile retailer — 500+ products, real-time inventory, promo pricing |
 
 </div>
@@ -142,14 +142,14 @@ const xeleste = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=neang-mengseang&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&count_private=true&rank_icon=github" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neang-mengseang&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=neang-mengseang&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=FFD700&icon_color=D4AF37&text_color=f5e6c8&border_color=B8860B&count_private=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neang-mengseang&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=FFD700&text_color=f5e6c8&border_color=B8860B&langs_count=8" />
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=neang-mengseang&theme=midnight-purple&hide_border=true&background=0d1117&ring=a78bfa&fire=c084fc&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=6e7681)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=neang-mengseang&hide_border=true&background=0d0d0d&ring=FFD700&fire=D4AF37&currStreakLabel=FFD700&sideLabels=f5e6c8&dates=8a6d1f&border=B8860B)](https://git.io/streak-stats)
 
 </div>
 
@@ -157,7 +157,7 @@ const xeleste = {
 <summary align="center">🏆 Trophies</summary>
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=neang-mengseang&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=neang-mengseang&theme=kimbie_dark&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 </details>
@@ -168,7 +168,7 @@ const xeleste = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neang-mengseang&bg_color=0d1117&color=a78bfa&line=7c3aed&point=c084fc&area=true&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=neang-mengseang&bg_color=0d0d0d&color=D4AF37&line=FFD700&point=f5e6c8&area=true&hide_border=true" />
 
 </div>
 
@@ -182,13 +182,13 @@ const xeleste = {
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3d2b00,100:6b4a00&height=120&section=footer&animation=fadeIn" />
 
 **⭐ Thanks for visiting — drop a star if something here is useful ⭐**
 
 *Open to SaaS collaborations, internal tooling, and interesting fintech problems.*
 
-[![Followers](https://img.shields.io/github/followers/neang-mengseang?style=flat-square&color=7c3aed&labelColor=0d1117&label=Followers)](https://github.com/neang-mengseang?tab=followers)
-[![Stars](https://img.shields.io/github/stars/neang-mengseang?style=flat-square&color=7c3aed&labelColor=0d1117&label=Total+Stars)](https://github.com/neang-mengseang)
+[![Followers](https://img.shields.io/github/followers/neang-mengseang?style=flat-square&color=D4AF37&labelColor=1a1400&label=Followers)](https://github.com/neang-mengseang?tab=followers)
+[![Stars](https://img.shields.io/github/stars/neang-mengseang?style=flat-square&color=D4AF37&labelColor=1a1400&label=Total+Stars)](https://github.com/neang-mengseang)
 
 </div>
