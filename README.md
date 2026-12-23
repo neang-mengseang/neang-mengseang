@@ -9,7 +9,7 @@
 <br/>
 
 <!-- SOCIAL BADGES -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-mengseang.netlify.app-D4AF37?style=flat-square&logo=google-chrome&logoColor=FFD700&labelColor=1a1400)](https://mengseang.netlify.app)
+[![skills.sh](https://skills.sh/b/rimorastudio/cognikit)](https://skills.sh/rimorastudio/cognikit)[![Portfolio](https://img.shields.io/badge/Portfolio-mengseang.netlify.app-D4AF37?style=flat-square&logo=google-chrome&logoColor=FFD700&labelColor=1a1400)](https://mengseang.netlify.app)
 [![Email](https://img.shields.io/badge/Email-xeleste.dev@gmail.com-D4AF37?style=flat-square&logo=gmail&logoColor=FFD700&labelColor=1a1400)](mailto:xeleste.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-neang--mengseang-D4AF37?style=flat-square&logo=linkedin&logoColor=FFD700&labelColor=1a1400)](https://www.linkedin.com/in/neang-mengseang/)
 [![Facebook](https://img.shields.io/badge/Facebook-neang.mengseang-D4AF37?style=flat-square&logo=facebook&logoColor=FFD700&labelColor=1a1400)](https://www.facebook.com/neang.mengseang/)
