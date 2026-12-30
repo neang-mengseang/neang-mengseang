@@ -64,7 +64,7 @@ const xeleste = {
 <td align="center" colspan="2"></td>
 </tr>
 <tr>
-<td align="center" colspan="4"><a href="https://rimorastudio.github.io/Aether/"><img src="https://opengraph.githubassets.com/1/RimoraStudio/Aether" width="260" alt="Aether"/></a><br/><b>Aether</b>: share one keyboard and mouse across multiple computers, encrypted with TLS. Free and open source for Windows and Linux<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
+<td align="center" colspan="4"><a href="https://rimorastudio.github.io/Aether/"><img src="assets/aether-favicon.ico" width="32" alt="Aether logo"/></a><br/><b>Aether</b>: share one keyboard and mouse across multiple computers, encrypted with TLS. Free and open source for Windows and Linux<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
 </tr>
 </table>
 
