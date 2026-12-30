@@ -127,16 +127,6 @@ const xeleste = {
 
 <br/>
 
-## 💼 Selected Client & Agency Work
-
-> Private/internal builds — shared here for context, not pinned via GitHub stats.
-
-- **ABA Bank Multi-Merchant Payment System** — dynamic EMV QR generation, Telegram bot notifications, an auto-verification worker, and a full PostgreSQL schema built from reverse-engineered payloads
-- **MR Mobile** — multi-tenant job listing platform with in-app chat, AI-assisted filtering, and a social feed UI
-- **StaffCore HRMS** — internal system replacing spreadsheet-based HR: automated onboarding, leave approvals, payroll exports, and a self-service portal
-- **CineZone** — full brand identity and UI/UX for a streaming platform, including a film-reel logo mark and 15 designed app screens
-
-<br/>
 
 ## 📊 GitHub Stats
 
