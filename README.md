@@ -63,6 +63,9 @@ const xeleste = {
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/RimoraStudio/nagadb-communities/main/docs/logo.png" width="48" alt="NagaDB logo"/><br/><b>NagaDB</b><br/>Self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB<br/><a href="https://github.com/RimoraStudio/nagadb-communities">Repo</a> · <a href="https://github.com/RimoraStudio/nagadb-communities/releases">Releases</a></td>
 <td align="center" colspan="2"></td>
 </tr>
+<tr>
+<td align="center" colspan="4"><a href="https://rimorastudio.github.io/Aether/"><img src="https://opengraph.githubassets.com/1/RimoraStudio/Aether" width="260" alt="Aether"/></a><br/><b>Aether</b>: share one keyboard and mouse across multiple computers, encrypted with TLS. Free and open source for Windows and Linux<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
+</tr>
 </table>
 
 **Open source**
@@ -74,7 +77,7 @@ const xeleste = {
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/Solar_System_Simulator"><img src="https://opengraph.githubassets.com/1/neang-mengseang/Solar_System_Simulator" width="260" alt="Solar System Simulator"/></a><br/><b>Solar System Simulator</b>: 3D with Three.js</td>
 </tr>
 <tr>
-<td align="center" colspan="3"><a href="https://github.com/RimoraStudio/Aether"><img src="https://opengraph.githubassets.com/1/RimoraStudio/Aether" width="260" alt="Aether"/></a><br/><b>Aether</b>: share one keyboard and mouse across multiple computers, encrypted with TLS. Free and open source for Windows and Linux<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
+<td align="center" colspan="3"><a href="https://github.com/RimoraStudio/nagadb-communities"><img src="https://opengraph.githubassets.com/1/RimoraStudio/nagadb-communities" width="260" alt="NagaDB"/></a><br/><b>NagaDB</b>: self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB, shipped as a Docker image</td>
 </tr>
 </table>
 
