@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3d2b00,100:6b4a00&height=200&section=header&text=Xeleste&fontSize=72&fontColor=FFD700&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%26%20Graphic%20Designer%20%7C%20Cambodia%20%F0%9F%87%B0%F0%9F%87%AD&descAlignY=58&descSize=18&descColor=D4AF37" alt="Xeleste — Software Engineer & Graphic Designer, Cambodia" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3d2b00,100:6b4a00&height=200&section=header&text=Xeleste&fontSize=72&fontColor=FFD700&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20and%20Graphic%20Designer%20%7C%20Cambodia%20%F0%9F%87%B0%F0%9F%87%AD&descAlignY=58&descSize=18&descColor=D4AF37" alt="Xeleste — Software Engineer & Graphic Designer, Cambodia" />
 
 <!-- TYPING SVG -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=FFD700&center=true&vCenter=true&width=650&lines=Building+real-world+systems+%F0%9F%8F%97%EF%B8%8F;Turning+client+payloads+into+production+schemas+%F0%9F%94%A7;Design+first%2C+then+code+it+right+%E2%9C%A8;Running+Rimora+Studio+%F0%9F%9A%80" alt="Rotating taglines" />
