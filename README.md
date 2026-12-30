@@ -110,7 +110,7 @@ const xeleste = {
 
 | 🚀 Rimora Studio | ⏱️ Velora |
 |:---:|:---:|
-| [![Rimora Studio](https://img.shields.io/badge/Visit-rimorastudio.netlify.app-D4AF37?style=for-the-badge&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimorastudio.netlify.app/) | [![Velora](https://img.shields.io/badge/Visit-velora.psalinks.com-D4AF37?style=for-the-badge&logo=clockify&logoColor=FFD700&labelColor=1a1400)](https://velora.psalinks.com/) |
+| [![Rimora Studio](https://img.shields.io/badge/Visit-rimorastudio.space-D4AF37?style=for-the-badge&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimorastudio.space/) | [![Velora](https://img.shields.io/badge/Visit-velora.psalinks.com-D4AF37?style=for-the-badge&logo=clockify&logoColor=FFD700&labelColor=1a1400)](https://velora.psalinks.com/) |
 | The studio's own site — Next.js, scroll-reactive animations, cursor parallax, and a bento-grid case-study layout | API-first cron automation platform — schedule, trigger, and monitor recurring jobs without owning scheduler infra |
 
 | 🔗 PsaLinks | 🔌 RimAPI |
