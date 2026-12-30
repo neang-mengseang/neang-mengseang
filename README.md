@@ -59,7 +59,7 @@ const xeleste = {
 <td align="center" width="25%"><img src="https://magic-qr.netlify.app/favicon.ico" width="48" alt="Magic QR logo"/><br/><b>Magic QR</b><br/>No-tracking QR generator<br/><a href="https://magic-qr.netlify.app">Live</a></td>
 </tr>
 <tr>
-<td align="center" width="25%"><b>RimAPI</b><br/>API gateway with JWT auth and rate limiting<br/><a href="https://rimapi.psalinks.com">Live</a></td>
+<td align="center" width="25%"><img src="assets/rimapi-logo.svg" width="48" alt="RimAPI logo"/><br/><b>RimAPI</b><br/>API gateway with JWT auth and rate limiting<br/><a href="https://rimapi.psalinks.com">Live</a></td>
 <td align="center" colspan="3"></td>
 </tr>
 </table>
