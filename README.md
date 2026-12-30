@@ -47,16 +47,34 @@ const xeleste = {
 
 ## 🌐 Selected Work
 
-| Product | What it does | Links |
-|:--|:--|:--|
-| **Velora** | API-first cron automation: schedule, trigger, and monitor recurring jobs | [Live](https://velora.psalinks.com/) · [SDK](https://github.com/neang-mengseang/velora-sdk) |
-| **PsaLinks** | Branded short links, real-time click analytics, multi-tenant workspaces | [Live](https://psalinks.com) |
-| **RimAPI** | API gateway with JWT auth, rate limiting, and a developer portal | [Live](https://rimapi.psalinks.com) |
-| **AngkorMobile** | Bilingual (EN/KH) e-commerce for a mobile retailer: 500+ products, real-time inventory | [Live](https://angkormobile.psalinks.com) |
-| **Magic QR** | No-tracking QR generator, 36 code types, runs entirely in the browser | [Live](https://magic-qr.netlify.app) |
-| **LLM Router** | Self-hosted, OpenAI-compatible gateway across 14 providers with auto-failover | [Repo](https://github.com/neang-mengseang/LLM-Router) |
-| **Khmer Chronicles** | Cultural news and travel platform celebrating Khmer identity | [Repo](https://github.com/neang-mengseang/KhmerChronicles) |
-| **Solar System Simulator** | 3D solar system built with Three.js and NASA-inspired visuals | [Repo](https://github.com/neang-mengseang/Solar_System_Simulator) |
+<div align="center">
+
+**Live products**
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="https://velora.psalinks.com/favicon.ico" width="48" alt="Velora logo"/><br/><b>Velora</b><br/>API-first cron automation<br/><a href="https://velora.psalinks.com/">Live</a> · <a href="https://github.com/neang-mengseang/velora-sdk">SDK</a></td>
+<td align="center" width="25%"><img src="https://psalinks.com/favicon.ico" width="48" alt="PsaLinks logo"/><br/><b>PsaLinks</b><br/>Branded short links and analytics<br/><a href="https://psalinks.com">Live</a></td>
+<td align="center" width="25%"><img src="https://angkormobile.psalinks.com/favicon.ico" width="48" alt="AngkorMobile logo"/><br/><b>AngkorMobile</b><br/>Bilingual e-commerce, 500+ products<br/><a href="https://angkormobile.psalinks.com">Live</a></td>
+<td align="center" width="25%"><img src="https://magic-qr.netlify.app/favicon.ico" width="48" alt="Magic QR logo"/><br/><b>Magic QR</b><br/>No-tracking QR generator<br/><a href="https://magic-qr.netlify.app">Live</a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><b>RimAPI</b><br/>API gateway with JWT auth and rate limiting<br/><a href="https://rimapi.psalinks.com">Live</a></td>
+<td align="center" colspan="3"></td>
+</tr>
+</table>
+
+**Open source**
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/neang-mengseang/LLM-Router"><img src="https://opengraph.githubassets.com/1/neang-mengseang/LLM-Router" width="260" alt="LLM Router"/></a><br/><b>LLM Router</b>: OpenAI-compatible gateway, 14 providers</td>
+<td align="center" width="33%"><a href="https://github.com/neang-mengseang/KhmerChronicles"><img src="https://opengraph.githubassets.com/1/neang-mengseang/KhmerChronicles" width="260" alt="Khmer Chronicles"/></a><br/><b>Khmer Chronicles</b>: cultural news and travel</td>
+<td align="center" width="33%"><a href="https://github.com/neang-mengseang/Solar_System_Simulator"><img src="https://opengraph.githubassets.com/1/neang-mengseang/Solar_System_Simulator" width="260" alt="Solar System Simulator"/></a><br/><b>Solar System Simulator</b>: 3D with Three.js</td>
+</tr>
+</table>
+
+</div>
 
 <br/>
 
