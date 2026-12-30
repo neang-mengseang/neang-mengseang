@@ -61,10 +61,7 @@ const xeleste = {
 <tr>
 <td align="center" width="25%"><img src="assets/rimapi-logo.svg" width="48" alt="RimAPI logo"/><br/><b>RimAPI</b><br/>API gateway with JWT auth and rate limiting<br/><a href="https://rimapi.psalinks.com">Live</a></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/RimoraStudio/nagadb-communities/main/docs/logo.png" width="48" alt="NagaDB logo"/><br/><b>NagaDB</b><br/>Self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB<br/><a href="https://github.com/RimoraStudio/nagadb-communities">Repo</a> · <a href="https://github.com/RimoraStudio/nagadb-communities/releases">Releases</a></td>
-<td align="center" colspan="2"></td>
-</tr>
-<tr>
-<td align="center" colspan="4"><a href="https://rimorastudio.github.io/Aether/"><img src="assets/aether-favicon.ico" width="32" alt="Aether logo"/></a><br/><b>Aether</b>: share one keyboard and mouse across multiple computers, encrypted with TLS. Free and open source for Windows and Linux<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
+<td align="center" colspan="2"><img src="assets/aether-favicon.ico" width="32" alt="Aether logo"/><br/><b>Aether</b><br/>Share one keyboard and mouse across computers, encrypted with TLS<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
 </tr>
 </table>
 
