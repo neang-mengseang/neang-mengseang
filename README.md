@@ -79,6 +79,9 @@ const xeleste = {
 <tr>
 <td align="center" colspan="3"><a href="https://github.com/RimoraStudio/nagadb-communities"><img src="https://opengraph.githubassets.com/1/RimoraStudio/nagadb-communities" width="260" alt="NagaDB"/></a><br/><b>NagaDB</b>: self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB, shipped as a Docker image</td>
 </tr>
+<tr>
+<td align="center" colspan="3"><a href="https://github.com/RimoraStudio/sanctum"><img src="https://opengraph.githubassets.com/1/RimoraStudio/sanctum" width="260" alt="Sanctum"/></a><br/><b>Sanctum</b>: self-hosted secrets management with machine identities, plus a CLI and SDK for injecting secrets into apps and CI<br/><a href="https://github.com/RimoraStudio/sanctum">Repo</a></td>
+</tr>
 </table>
 
 </div>
