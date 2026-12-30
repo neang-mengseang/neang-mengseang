@@ -55,7 +55,7 @@ const xeleste = {
 <tr>
 <td align="center" width="25%"><img src="https://velora.psalinks.com/favicon.ico" width="48" alt="Velora logo"/><br/><b>Velora</b><br/>API-first cron automation<br/><a href="https://velora.psalinks.com/">Live</a> · <a href="https://github.com/neang-mengseang/velora-sdk">SDK</a></td>
 <td align="center" width="25%"><img src="https://psalinks.com/favicon.ico" width="48" alt="PsaLinks logo"/><br/><b>PsaLinks</b><br/>Branded short links and analytics<br/><a href="https://psalinks.com">Live</a></td>
-<td align="center" width="25%"><img src="https://angkormobile.psalinks.com/favicon.ico" width="48" alt="AngkorMobile logo"/><br/><b>AngkorMobile</b><br/>Bilingual e-commerce, 500+ products<br/><a href="https://angkormobile.psalinks.com">Live</a></td>
+<td align="center" width="25%"><img src="https://angkormobile.psalinks.com/logo/logo-gold.svg" width="48" alt="AngkorMobile logo"/><br/><b>AngkorMobile</b><br/>Bilingual e-commerce, 500+ products<br/><a href="https://angkormobile.psalinks.com">Live</a></td>
 <td align="center" width="25%"><img src="https://magic-qr.netlify.app/favicon.ico" width="48" alt="Magic QR logo"/><br/><b>Magic QR</b><br/>No-tracking QR generator<br/><a href="https://magic-qr.netlify.app">Live</a></td>
 </tr>
 <tr>
