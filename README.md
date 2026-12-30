@@ -72,6 +72,9 @@ const xeleste = {
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/KhmerChronicles"><img src="https://opengraph.githubassets.com/1/neang-mengseang/KhmerChronicles" width="260" alt="Khmer Chronicles"/></a><br/><b>Khmer Chronicles</b>: cultural news and travel</td>
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/Solar_System_Simulator"><img src="https://opengraph.githubassets.com/1/neang-mengseang/Solar_System_Simulator" width="260" alt="Solar System Simulator"/></a><br/><b>Solar System Simulator</b>: 3D with Three.js</td>
 </tr>
+<tr>
+<td align="center" colspan="3"><a href="https://github.com/RimoraStudio/nagadb-communities"><img src="https://opengraph.githubassets.com/1/RimoraStudio/nagadb-communities" width="260" alt="NagaDB"/></a><br/><b>NagaDB</b>: self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB, shipped as a Docker image</td>
+</tr>
 </table>
 
 </div>
