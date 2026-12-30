@@ -73,6 +73,9 @@ const xeleste = {
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/KhmerChronicles"><img src="https://opengraph.githubassets.com/1/neang-mengseang/KhmerChronicles" width="260" alt="Khmer Chronicles"/></a><br/><b>Khmer Chronicles</b>: cultural news and travel</td>
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/Solar_System_Simulator"><img src="https://opengraph.githubassets.com/1/neang-mengseang/Solar_System_Simulator" width="260" alt="Solar System Simulator"/></a><br/><b>Solar System Simulator</b>: 3D with Three.js</td>
 </tr>
+<tr>
+<td align="center" colspan="3"><a href="https://github.com/RimoraStudio/Aether"><img src="https://opengraph.githubassets.com/1/RimoraStudio/Aether" width="260" alt="Aether"/></a><br/><b>Aether</b>: share one keyboard and mouse across multiple computers, encrypted with TLS. Free and open source for Windows and Linux<br/><a href="https://rimorastudio.github.io/Aether/">Website</a> · <a href="https://github.com/RimoraStudio/Aether">Repo</a></td>
+</tr>
 </table>
 
 </div>
