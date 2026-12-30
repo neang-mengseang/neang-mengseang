@@ -9,7 +9,8 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-neang--mengseang-D4AF37?style=flat-square&logo=linkedin&logoColor=FFD700&labelColor=1a1400)](https://www.linkedin.com/in/neang-mengseang/)
-[![Rimora Studio](https://img.shields.io/badge/Website-rimorastudio.space-D4AF37?style=flat-square&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimorastudio.space/)
+[![Rimora Studio](https://img.shields.io/badge/Agency-rimora.space-D4AF37?style=flat-square&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimora.space/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mengseang.rimora.space-D4AF37?style=flat-square&logo=googlechrome&logoColor=FFD700&labelColor=1a1400)](https://mengseang.rimora.space/)
 [![committers.top badge](https://user-badge.committers.top/cambodia/neang-mengseang.svg)](https://user-badge.committers.top/cambodia/neang-mengseang)
 
 </div>
@@ -109,6 +110,7 @@ const xeleste = {
 **⭐ Thanks for visiting. A star on any project helps! ⭐**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=flat-square&logo=linkedin&logoColor=FFD700&labelColor=1a1400)](https://www.linkedin.com/in/neang-mengseang/)
-[![Rimora Studio](https://img.shields.io/badge/Website-Rimora_Studio-D4AF37?style=flat-square&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimorastudio.space/)
+[![Rimora Studio](https://img.shields.io/badge/Agency-Rimora_Studio-D4AF37?style=flat-square&logo=vercel&logoColor=FFD700&labelColor=1a1400)](https://rimora.space/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Work-D4AF37?style=flat-square&logo=googlechrome&logoColor=FFD700&labelColor=1a1400)](https://mengseang.rimora.space/)
 
 </div>
