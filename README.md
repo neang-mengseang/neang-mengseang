@@ -60,7 +60,8 @@ const xeleste = {
 </tr>
 <tr>
 <td align="center" width="25%"><img src="assets/rimapi-logo.svg" width="48" alt="RimAPI logo"/><br/><b>RimAPI</b><br/>API gateway with JWT auth and rate limiting<br/><a href="https://rimapi.psalinks.com">Live</a></td>
-<td align="center" colspan="3"></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/RimoraStudio/nagadb-communities/main/docs/logo.png" width="48" alt="NagaDB logo"/><br/><b>NagaDB</b><br/>Self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB<br/><a href="https://github.com/RimoraStudio/nagadb-communities">Repo</a> · <a href="https://github.com/RimoraStudio/nagadb-communities/releases">Releases</a></td>
+<td align="center" colspan="2"></td>
 </tr>
 </table>
 
@@ -71,9 +72,6 @@ const xeleste = {
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/LLM-Router"><img src="https://opengraph.githubassets.com/1/neang-mengseang/LLM-Router" width="260" alt="LLM Router"/></a><br/><b>LLM Router</b>: OpenAI-compatible gateway, 14 providers</td>
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/KhmerChronicles"><img src="https://opengraph.githubassets.com/1/neang-mengseang/KhmerChronicles" width="260" alt="Khmer Chronicles"/></a><br/><b>Khmer Chronicles</b>: cultural news and travel</td>
 <td align="center" width="33%"><a href="https://github.com/neang-mengseang/Solar_System_Simulator"><img src="https://opengraph.githubassets.com/1/neang-mengseang/Solar_System_Simulator" width="260" alt="Solar System Simulator"/></a><br/><b>Solar System Simulator</b>: 3D with Three.js</td>
-</tr>
-<tr>
-<td align="center" colspan="3"><a href="https://github.com/RimoraStudio/nagadb-communities"><img src="https://opengraph.githubassets.com/1/RimoraStudio/nagadb-communities" width="260" alt="NagaDB"/></a><br/><b>NagaDB</b>: self-hosted multi-tenant control plane for PostgreSQL, MySQL and MariaDB, shipped as a Docker image</td>
 </tr>
 </table>
 
