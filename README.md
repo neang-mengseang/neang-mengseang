@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I'm **Xeleste**, an Engineer and Graphic Designer based in **Cambodia 🇰🇭**. I run **Rimora Studio**, a small digital agency covering design, development, and digital marketing.
+I'm **Xeleste**, an Software Engineer and Graphic Designer based in **Cambodia 🇰🇭**. I run **Rimora Studio**, a small digital agency covering design, development, and digital marketing.
 
 I started in design tools and drifted into code until the two stopped feeling like separate disciplines. These days I move between Figma and a Postgres schema in the same afternoon.
 
